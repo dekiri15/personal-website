@@ -364,3 +364,68 @@ body {
     justify-content: center;
   }
 }
+
+.hero h1.hero-headline {
+  font-size: 1.8rem;
+  line-height: 1.35;
+  margin-bottom: 28px;
+}
+
+/* Dusk photo behind the hero */
+.hero {
+  background:
+    linear-gradient(90deg, rgba(12, 10, 24, 0.55), rgba(12, 10, 24, 0.05)),
+    url("assets/campanile-dusk.jpg") center 15% / cover no-repeat;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+  color: #fff;
+}
+
+.hero .accent {
+  color: #ffd27a;
+}
+
+.hero .hero-headline {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 520px;
+  margin: 0 0 28px;
+}
+
+.hero .btn-secondary {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.hero-photo {
+  border-color: rgba(255, 255, 255, 0.85);
+}
+
+.footer a {
+  color: inherit;
+}
+
+.hero .container {
+  width: 100%;
+}
+
+.hero h1,
+.hero .hero-headline {
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+}
+
+@media (max-width: 600px) {
+  /* the name is already large in the hero */
+  .nav-logo {
+    display: none;
+  }
+  .nav-inner {
+    justify-content: center;
+  }
+  .hero {
+    background:
+      linear-gradient(rgba(12, 10, 24, 0.5), rgba(12, 10, 24, 0.5)),
+      url("assets/campanile-dusk.jpg") 80% center / cover no-repeat;
+  }
+}
